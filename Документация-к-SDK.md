@@ -1,1 +1,1 @@
-Welcome to the SAMP_API wiki!
+Здесь будет описан основной функционал SDK
